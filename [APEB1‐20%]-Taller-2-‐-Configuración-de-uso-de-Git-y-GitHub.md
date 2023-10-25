@@ -45,6 +45,7 @@
 <img src="https://github.com/nayecast/APEB1-Taller1/blob/main/37.png" width="500" height="450">
  </p>
 
+* Ahora comenzamos a trabajar en un nuevo proyecto para que este quede guardado en la nube utlizando el git status, github, git add, git commit y git push
 <p align="center">
         <img src="https://github.com/nayecast/APEB1-Taller1/blob/main/32.png" width="500" height="450">
 <img src="https://github.com/nayecast/APEB1-Taller1/blob/main/36.png" width="500" height="450">
