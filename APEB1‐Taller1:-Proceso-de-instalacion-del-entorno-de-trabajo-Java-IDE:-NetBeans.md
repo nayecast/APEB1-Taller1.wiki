@@ -1,6 +1,6 @@
 **DATOS ACADEMICOS**
 
-**Asignatura:** Introducción a la programación
+**Asignatura:** Introducción a la programacion
 
 **Estudiante:** Nayeli Castillo
 
